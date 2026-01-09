@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>BeyinX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>BeyinX</header>
+
+<div class="box">
+  <h2>Hoş Geldin</h2>
+  <input type="text" id="name" placeholder="Ad">
+  <input type="text" id="surname" placeholder="Soyad">
+  <button onclick="start()">Başla</button>
+</div>
+
+<script>
+function start(){
+  let n=document.getElementById("name").value;
+  let s=document.getElementById("surname").value;
+  if(n==""||s==""){ alert("Ad Soyad gir"); return; }
+  localStorage.setItem("user", n+" "+s);
+  window.location="categories.html";
+}
+</script>
+
+</body>
+</html>

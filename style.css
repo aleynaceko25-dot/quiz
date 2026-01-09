@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5; /* Açık beyaz arka plan */
+  color: rgb(255, 255, 255);
+  text-align: center;
+
+  /* Yeni eklenenler: Kutu ortalama */
+  display: flex;
+  flex-direction: column; /* Header üstte, içerik aşağı */
+  justify-content: center; /* Dikey ortala */
+  align-items: center;     /* Yatay ortala */
+  height: 100vh;           /* Tam ekran yüksekliği */
+}
+
+header {
+  background: #000000; /* Siyah */
+  padding: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Kategoriler kutu tasarımı */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+
+  /* Ortada sabitlemek için margin kaldırdık */
+  margin-top: 0;
+}
+
+.categories a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  width: 180px;
+  height: 100px;
+  border-radius: 20px;
+  border: 2px solid rgb(255, 255, 255);
+  transition: all 0.3s ease;
+}
+
+.categories a:hover {
+  background: rgb(255, 255, 255);
+  color: #000000;
+  transform: scale(1.1);
+}
+
+/* Quiz kutusu ve seçenekler eski kodunla aynı kalabilir */
+.box {
+  width: 500px;
+  margin: 60px auto;
+  background: #000;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Seçenekler konteyneri */
+#options {
+  display: flex;
+  flex-direction: column; /* Şıkları dikey sırala */
+  gap: 15px;              /* Şıklar arasında boşluk */
+}
+
+/* Her bir şık */
+#options label {
+  display: flex;
+  align-items: center;     /* Radio ve yazı dikey ortada */
+  justify-content: flex-start; /* Radio ve yazı sol hizalı */
+  background: #222;        /* Siyah ton */
+  padding: 12px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+  color: rgb(255, 255, 255);
+  transition: all 0.3s;
+}
+
+/* Radio butonları */
+#options input[type="radio"] {
+  margin-right: 15px;
+  transform: scale(1.2);
+}
+
+/* Hover efekti */
+#options label:hover {
+  background: #000000;  /* Siyah hover */
+  color: rgb(255, 255, 255);
+}
+
+/* Seçili şık */
+#options input[type="radio"]:checked + span {
+  font-weight: bold;
+}
